@@ -1,0 +1,833 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.menuhon a{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    float: left;
+    width: 20%;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+    border: 5px double;
+}
+.menuhon a:hover{
+    background-color: peru;
+    color: maroon;
+}
+.pag3{
+    background-color: sienna;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    color: bisque;
+    font-size: 50px;
+    font-family:'Times New Roman';
+}
+.titulosss{
+    color: aqua;
+    font-family: Georgia;
+}
+.tituloinicio{
+   border: 5px solid white;
+   width: 300px;
+   text-align: center;
+   color: white;
+   top: 10%;
+   left: 80%;
+   position: absolute;
+   font-size: 30px;
+   background-color:saddlebrown;
+   font-family:sans-serif;
+   font-style: oblique;
+}
+.reinicio{
+    border: 5px solid white;
+   width: 300px;
+   text-align: center;
+   color: white;
+   top: 92%;
+   left: 4%;
+   position: absolute;
+   font-size: 30px;
+   background-color:saddlebrown;
+   font-family:sans-serif;
+   font-style: oblique;
+}
+
+.inicio{
+    background-image: url(../imagenes/portada.jpg);
+    width: 100VW;
+    height: 100VH;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    
+}
+.baner{
+    background-image: url(../imagenes/baneer.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100VW;
+    height: 100VH;
+    background-position: center;
+    
+}
+
+.titulos{
+    background-position:center ;
+    color: maroon;
+    font-size: 50px;
+    font-family: serif;
+    
+    
+}
+.divtitu{
+    display: flex;
+    justify-content: center;
+    background-color:chocolate;
+    border-radius: 70px;
+    
+}
+/*para registro*/
+.bodyregistro{
+    background-image: url(../imagenes/fondoregistro.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.divregistro {
+    width: 600px;
+    height: 560px;
+    background-color: rgb(15, 15, 15,0.5);
+    border-radius: 20%;
+
+}
+
+.datos{
+    font-size: 30px;
+    color: white;
+}
+.cajas{
+    width: 300px;
+    height: 35px;
+    background-color: rgba(64, 226, 213, 0.801);
+    border-radius: 20px;
+    font-size: 20px;
+    color: black;
+}
+.enviar{
+    background-color: cadetblue;
+    width: 150px;
+    height: 40px;
+    font-size: 20px;
+    font-family: Impact ;
+    font-style: italic;
+}
+
+/*para pedidos*/
+.bodypedido{
+    background-image: url(../imagenes/fondopedido.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.pedidosdiv{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(64, 218, 115,0.75);
+}
+
+.select{
+    width: 150px ;
+    height: 40px;
+    background-color: rgba(192, 196, 196, 0.5);
+}
+.opciones{
+    color: white;
+    background-color:rgba(12, 12, 12, 0.5);
+    font-size: 20px;
+    font-family:'Times New Roman';
+}
+
+.contenedorenvio{
+    background-color: rgba(115, 184, 241, 0.4);
+    display: flex;
+    width: 80%;
+    height: 200px;
+    border-radius: 15px;
+    justify-content: center;
+}
+
+
+.bordeee{
+    color: black;
+    font-size: 30px;
+}
+
+.titupedidos{
+        background-position:center ;
+        color: rgb(22, 22, 22);
+        font-size: 40px;
+        font-family: serif;
+        font-style: oblique;        
+}
+.contenedor{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+.productos{
+    background-color: rgb(115, 241, 199,0.4);
+    width: 900px;
+    padding: 50px;
+    margin: 30px;
+    font-size: 25px;
+    border-radius: 30px;
+}
+.pedidoenviar{
+    background-color: rgba(0, 0, 0, 0.644);
+    width: 300px;
+    height: 50px;
+    color: rgb(231, 240, 240);
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 40px;
+}
+
+/*para menu 1*/
+.bodypan{
+    background-image: url(../imagenes/fondobod.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.pan1{
+    display: flex;
+    justify-content: center;
+}
+.cauca{
+    background-image: url(../imagenes/caucaa.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 60px;
+}
+.sarnitas{
+    background-image: url(../imagenes/SARNITA.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+
+.pan2{
+    display: flex;
+    justify-content: center;
+    opacity: 1;
+}
+.cachitos{
+    background-image: url(../imagenes/cahito.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.maraqueta{
+    background-image: url(../imagenes/marraqueta.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.pan3{
+    display: flex;
+    justify-content: center;
+}
+.canela{
+    background-image: url(../imagenes/canela.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 50px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.cocoyog{
+    background-image: url(../imagenes/cocoyogut.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.pan4{
+    display: flex;
+    justify-content: center;
+}
+.zanahora{
+    background-image: url(../imagenes/zanahoria.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.croissant{
+    background-image: url(../imagenes/croissnat.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.pan5{
+    display: flex;
+    justify-content: center;
+}
+.coco{
+    background-image: url(../imagenes/coco.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.manzana{
+    background-image: url(../imagenes/manzana.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.pan6{
+    display: flex;
+    justify-content: center;
+}
+.maiz{
+    background-image: url(../imagenes/maiz.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.chamillo{
+    background-image: url(../imagenes/chamillo.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.pan7{
+    display: flex;
+    justify-content: center;
+}
+.anis{
+    background-image: url(../imagenes/anis.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.pan8{
+    display: flex;
+    justify-content: center;
+}
+.quinua{
+    background-image: url(../imagenes/quinoa.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.avena{
+    background-image: url(../imagenes/avena.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.pan9{
+    display: flex;
+    justify-content: center;
+}
+.chocolate{
+    background-image: url(../imagenes/chocolate.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.biscocho{
+    background-image: url(../imagenes/biscoocho.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.pan10{
+    display: flex;
+    justify-content: center;
+}
+.combinado{
+    background-image: url(../imagenes/combinado.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.molde{
+    background-image: url(../imagenes/molde.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+/*para menu 2*/
+.bodyqueque{
+    background-image: url(../imagenes/queques.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.titulos2{
+    background-position:center ;
+    color: coral;
+    font-size: 50px;
+    font-family: serif;
+    
+    
+}
+.divtitu2{
+    display: flex;
+    justify-content: center;
+    background-color:rgba(112, 23, 7, 0.973);
+    border-radius: 70px;
+    
+}
+.queques1{
+    display: flex;
+    justify-content: center;
+}
+.marmolado{
+    background-image: url(../imagenes/menu2/marmolado.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.choclo{
+    background-image: url(../imagenes/menu2/CHOCLO.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+.queques2{
+    display: flex;
+    justify-content: center;
+}
+.chocolatee{
+    background-image: url(../imagenes/menu2/chocolate.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.vainilla{
+    background-image: url(../imagenes/menu2/vainilla.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.queques3{
+    display: flex;
+    justify-content: center;
+}
+.piñaa{
+    background-image: url(../imagenes/menu2/PIÑA.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.queques4{
+    display: flex;
+    justify-content: center;
+}
+.platano{
+    background-image: url(../imagenes/menu2/PLATANO.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.naranja{
+    background-image: url(../imagenes/menu2/NARANJA.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.queques5{
+    display: flex;
+    justify-content: center;
+}
+.cholovaili{
+    background-image: url(../imagenes/menu2/CHISPAS.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.queques6{
+    display: flex;
+    justify-content: center;
+}
+.choconora{
+    background-image: url(../imagenes/menu2/NARACHIS.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.chocoplata{
+    background-image: url(../imagenes/menu2/CHISPLA.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+
+/*para menu 3*/
+.bodyenpanada{
+    background-image: url(../imagenes/ENPANADAS.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.titulos3{
+    background-position:center ;
+    color:aquamarine;
+    font-size: 50px;
+    font-family: serif;
+    
+    
+}
+.divtitu3{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(29, 29, 94);
+    border-radius: 70px;
+    
+}
+.enpanadas1{
+    display: flex;
+    justify-content: center;
+}
+.queso{
+    background-image: url(../imagenes/menu3/queso.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.mermelada{
+    background-image: url(../imagenes/menu3/MERMELADA.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.enpanadas2{
+    display: flex;
+    justify-content: center;
+}
+.jamon{
+    background-image: url(../imagenes/menu3/JAMON.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.enpanadas3{
+    display: flex;
+    justify-content: center;
+}
+.carne{
+    background-image: url(../imagenes/menu3/CARNE.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;
+    margin: 50px;
+}
+.pollo{
+    background-image: url(../imagenes/menu3/POLLO.jpg);
+    width: 700px;
+    height: 400px;
+    border-radius: 20px;
+    
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content:end;
+    align-items:end;
+    font-size: 50px;    
+}
+.parraf{
+    font-size: 35px;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.mision{
+    width: 700px;
+    height: 500px;
+    text-align: justify;
+    margin: 3%;
+}
+.paginainiciala{
+    display: flex;
+    justify-content: center;
+}
